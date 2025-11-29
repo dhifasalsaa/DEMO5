@@ -11,6 +11,7 @@ class ThemeController extends GetxController {
     _loadTheme();
   }
 
+  //shared_preferences
   void toggleTheme() async {
     isDark.value = !isDark.value;
     Get.changeThemeMode(isDark.value ? ThemeMode.dark : ThemeMode.light);

@@ -1,5 +1,6 @@
 import '../models/product.dart';
 
+//Hive menu
 final List<Product> sampleProducts = List.generate(8, (i) {
   final names = [
     'Americano',

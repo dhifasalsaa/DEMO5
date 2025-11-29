@@ -6,6 +6,7 @@ import '../../../models/cart_item.dart';
 class CartController extends GetxController {
   late Box<CartItem> cartBox;
 
+  //Hive Keranjang
   @override
   void onInit() {
     super.onInit();
